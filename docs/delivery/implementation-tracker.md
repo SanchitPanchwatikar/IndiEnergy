@@ -1,6 +1,6 @@
 # AuraSync Implementation Tracker
 
-> **Document control:** Version 0.8 | Status: Active register — P0 decisions proposed, P1 site in progress, five unapproved external drafts recorded | Owner: Delivery lead (TBD) | Last reviewed: 2026-12-01
+> **Document control:** Version 0.9 | Status: Active register — P0 decisions proposed, P1 site in progress, five unapproved external drafts recorded | Owner: Delivery lead (TBD) | Last reviewed: 2026-12-01
 
 This is the authoritative status, ownership, evidence, blocker, and traceability register for [`QWEN_IMPLEMENTATION_TASKS.md`](../../QWEN_IMPLEMENTATION_TASKS.md). The checkboxes in the backlog are a convenience only; update this register when work starts or finishes.
 
@@ -12,6 +12,12 @@ This is the authoritative status, ownership, evidence, blocker, and traceability
 - For Blocked/Deferred, record the missing decision, dependency, approver, and next review date.
 - Phase order and task IDs are strict: work on the next task in ID order, one task at a time. If it is blocked, stop; continue out of sequence only after the founder records an explicit exception and rationale. Never start a later phase before its gate is approved.
 - Link evidence to a reviewable artifact (PR, test report, decision, signed review, or deployment record). Do not put secrets or raw user/sensor data in this tracker.
+
+## Recorded exceptions
+
+The backlog allows out-of-sequence work only when the founder records the exception and its rationale here.
+
+- **F3.3, authorized 2026-12-01.** Rationale: it closes an operational gap on the already-built P1 site — a public support route and reachable legal pages — and needs no product scope, claims, privacy, hosting, hardware or commercial decision. F0.1–F0.4 remain unapproved and phase gate 0 still stands, so F3.3 stays **In progress** rather than Done until its remaining blockers clear.
 
 ## Tracker
 
@@ -35,7 +41,7 @@ This is the authoritative status, ownership, evidence, blocker, and traceability
 | [F2.5](../../QWEN_IMPLEMENTATION_TASKS.md) — Set accessibility requirements | Not started | Unassigned | — | F0.1, F2.1 | [pre-launch experience](../solution-design/01-prelaunch-experience.md), [companion app](../solution-design/02-companion-app.md) |
 | [F3.1](../../QWEN_IMPLEMENTATION_TASKS.md) — Align site with approved V1/claims | In progress | Founder / web engineering | Next.js scaffold, tokens, CI workflow, and home/how-it-works/status pages, committed and pushed to `main` at `69b3e74` with CI passing (run 44993803451); [copy audit](../product/website-copy-register.md) maps every block to the matrix — no unapproved assertion, 2 accuracy items open | F0.3 approval and copy sign-off | [claims matrix](../product/claims-matrix.md), [pre-launch experience](../solution-design/01-prelaunch-experience.md), [ADR-0012](../adr/0012-website-and-prototype-stack.md) |
 | [F3.2](../../QWEN_IMPLEMENTATION_TASKS.md) — Implement waitlist flow | Not started | Unassigned | — | F1.7, F2.3, F3.1 | [pre-launch experience](../solution-design/01-prelaunch-experience.md) |
-| [F3.3](../../QWEN_IMPLEMENTATION_TASKS.md) — Add public-site operational basics | Not started | Unassigned | — | F2.5, F3.1 | [pre-launch experience](../solution-design/01-prelaunch-experience.md) |
+| [F3.3](../../QWEN_IMPLEMENTATION_TASKS.md) — Add public-site operational basics | In progress | Founder / web engineering | `/contact` route added with no form, inbox, analytics or data capture; Contact, Privacy and Terms linked from every page through the footer; the privacy notice now links to it instead of saying no route exists; copy re-audited in [the copy register](../product/website-copy-register.md) v0.3; `npm run typecheck`, `lint` and `build` pass with `/contact` prerendered | No monitored support address is published yet, so the route states it is closed; F2.5 accessibility criteria and the launch-market privacy/terms review remain unapproved | [pre-launch experience](../solution-design/01-prelaunch-experience.md), [copy register](../product/website-copy-register.md) |
 | [F3.4](../../QWEN_IMPLEMENTATION_TASKS.md) — Deploy preview | Not started | Unassigned | — | F2.4, F3.1–F3.3 | [production operations](../solution-design/04-production-operations.md) |
 | [F4.1](../../QWEN_IMPLEMENTATION_TASKS.md) — Build app shell/onboarding | Not started | Unassigned | — | F2.2, F2.5 | [companion app](../solution-design/02-companion-app.md) |
 | [F4.2](../../QWEN_IMPLEMENTATION_TASKS.md) — Add typed device adapter | Not started | Unassigned | — | F1.2, ADR-0004 | [device and data](../solution-design/03-device-and-data.md) |

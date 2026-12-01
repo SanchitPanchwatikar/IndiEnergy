@@ -49,8 +49,10 @@ export default function PrivacyPage() {
         <div>
           <h2 className="font-display text-2xl text-ink">Contact</h2>
           <p className="mt-2">
-            There is no contact route or mailing list active yet. When one
-            opens, it will be listed here and in the site footer.
+            There is no monitored support address or mailing list active yet.
+            The <Link href="/contact" className="font-medium text-clay-ink underline decoration-clay/60 underline-offset-4 hover:decoration-clay-ink">contact page</Link>{" "}
+            states what will open there and when. It does not accept messages
+            today, so nothing you would send can reach anyone yet.
           </p>
         </div>
 

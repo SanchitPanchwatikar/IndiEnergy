@@ -1,14 +1,15 @@
 # Website Copy Register — Claims Matrix Mapping
 
-> **Document control:** Version 0.2 | Status: Draft audit — no claim approved | Owner: Founder / product copy owner | Last reviewed: 2026-11-21 (audit date)
+> **Document control:** Version 0.3 | Status: Draft audit — no claim approved | Owner: Founder / product copy owner | Last reviewed: 2026-12-01 (re-audit after F3.3)
 
 This register maps the public copy on the P1 website to the [claims matrix](claims-matrix.md), as required by [ADR-0010](../adr/0010-public-claims-ceiling.md) ("every public claim must map to a claims-matrix row"). It is an audit record, not an approval. No claim in the matrix has an evidence link, an approver, or a market recorded, so **no benefit, outcome, diagnostic, or measurement claim is approved for publication**.
 
 ## Scope and method
 
-- **Pages audited:** `/` (home), `/how-it-works`, `/concept-status`, `/privacy`, `/terms`.
+- **Pages audited:** `/` (home), `/how-it-works`, `/concept-status`, `/privacy`, `/terms`, and `/contact` (added 2026-12-01 under F3.3).
 - **State audited:** the working tree on 2026-11-21, before commit and before any deployment. At audit time nothing had been pushed or published; the work has since been committed and pushed to `main` (`69b3e74`, CI passing) and remains undeployed.
 - **Ceiling applied:** ADR-0010 Option A — concept-only factual description, explicit non-claims, C-002-type feature description, and C-001-type measurement description with a quality caveat. Benefit language (C-003) is excluded entirely.
+- **Re-audit, 2026-12-01:** the `/contact` route was added, the footer gained a Contact link, and the privacy notice's Contact paragraph was corrected to link to it instead of stating no route exists. The new page was scanned and mapped below; it asserts no claim, and no matrix row changed state.
 - **Method:** each block of claims-bearing copy was read on the page and mapped to a matrix row, to "non-claim", or to "no claim" (governance/status/navigation text). Copy was also scanned for the terms `energy, detect, diagnose, treat, cure, prevent, stress, anxiety, depression, burnout, calm, proven, clinical, reduce, improve, relieve, benefit, guarantee, track, monitor, measure`. Every hit was then classified as an assertion, a negation, or a stated limitation.
 
 ## Result
@@ -80,6 +81,18 @@ Status column uses the matrix's own states. "Within ceiling" means the copy stay
 | Privacy: "We collect nothing here today"; waitlist intent; local-first app intent | Non-claim | — | Marked "Draft for review"; makes no compliance claim for any market. |
 | Terms: "No offer for sale"; "Not medical advice"; content may change; no warranty | Non-claim; C-006 | — | Reinforces that nothing on the site is an offer or medical advice. |
 
+### `/contact`
+
+| Copy block | Matrix mapping | Status | Note |
+|---|---|---|---|
+| H1 "No inbox is open yet." and the intro paragraph | Non-claim — availability | — | States the support route is closed; makes no offer and no capability claim. |
+| "What will open here" | Non-claim — governance | — | Names a precondition (a monitored address with a named owner) before any waitlist or pilot. |
+| "Health and safety" | Non-claim; C-006 | Prohibited (as negation) | "Nothing here is medical advice… does not provide care"; directs to a professional, a local emergency number, or a crisis service. |
+| "Reporting something wrong on this site" | Non-claim — governance | — | Treats overstated copy as a defect rather than a marketing claim. |
+| "What this page does not do" | Non-claim | — | No form, capture, chat or analytics; matches the site as built. |
+| "Status" | Non-claim — status | — | Route inactive; says where it will be published when it opens. |
+| Footer "Contact" link; privacy-notice Contact paragraph | No claim — navigation | — | Adds a link and corrects a now-stale sentence; no capability wording. |
+
 ## Prohibited-language scan
 
 The scan ran over `app/` and `components/`. The raw grep returned **56 lines**, but 36 of them matched only because the term `track` also matches Tailwind's `tracking-*` type utilities (e.g. `tracking-[0.22em]`, `tracking-wide`); one further line was the `prefers-reduced-motion: reduce` rule in `app/globals.css`, which is not copy. After removing those, **19 lines of page copy** remained, holding **39 term occurrences**. Classification of every group:
@@ -96,6 +109,8 @@ The scan ran over `app/` and `components/`. The raw grep returned **56 lines**, 
 The declared term set also included `measure`, `monitor`, `relieve` and `benefit`. Those add four further lines (`/` measurement caveat, `/how-it-works` local-storage and stop notes, `/privacy`), all neutral engineering or privacy wording with no efficacy claim, for 23 copy lines in total.
 
 One further "treat" occurrence is engineering prose, not a health claim: `/how-it-works` says offline use and a sensor-free path "are treated as first-class" — it is counted above but carries no medical meaning.
+
+**Re-run after `/contact` (2026-12-01).** The scan was repeated over `app/` and `components/` with the full declared term set, including `measure`, `monitor`, `relieve` and `benefit`. It returned **26 copy lines holding 46 occurrences**, against 24 lines and 44 occurrences immediately before the `/contact` change. Both new hits are on `/contact`: `monitored` ("a monitored support address"), which is support-ownership prose with no measurement claim, and `treated` ("treated as a defect"), governance prose with no medical meaning — the same class as the "treated as first-class" note above. No C-005 or C-006 phrase appears outside a negation on the new page, and the page has no form, field, or submit path.
 
 No C-005 or C-006 phrase appears outside a negation. No testimonial, study, endorsement, price, launch date, stock level, or simulated authentication/payment flow exists anywhere in the app.
 

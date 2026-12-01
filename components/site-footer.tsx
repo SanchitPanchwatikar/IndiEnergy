@@ -38,6 +38,14 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link
+                  href="/contact"
+                  className="text-cream/75 transition-colors hover:text-amber"
+                >
+                  Contact
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/privacy"
                   className="text-cream/75 transition-colors hover:text-amber"
                 >
