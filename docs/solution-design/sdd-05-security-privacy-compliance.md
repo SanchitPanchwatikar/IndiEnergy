@@ -1,6 +1,6 @@
 # SDD-05 · Security, Privacy, Safety and Compliance
 
-> **Repository status:** Imported draft, source `03-solution-design-05-security-privacy-compliance.md` (v0.1 draft, 21 Nov 2026). Not approved. Its ADR-013/ADR-014 IDs clash with the IDs already used in [the ADR log](../adr/README.md), so they are unresolved proposals, not registered decisions. Its parent documents (`00-README.md`, `01-cto-technology-strategy.md`, `02-enterprise-architecture.md`) are not in this repository yet. See [the open conflicts](../README.md#open-conflicts-in-the-imported-hew-drafts). Body unedited from the source draft.
+> **Repository status:** Imported draft, source `03-solution-design-05-security-privacy-compliance.md` (v0.1 draft, 21 Nov 2026). Not approved. Its ADR-013/ADR-014 IDs clash with the IDs already used in [the ADR log](../adr/README.md), so they are unresolved proposals, not registered decisions. Its parent documents (`00-README.md`, `01-cto-technology-strategy.md`, `02-enterprise-architecture.md`) are unavailable in this repository and are not being imported with this set, and SDD-02 is absent as well, so citations to any of them are informational only and confer no approval. See [the open conflicts](../README.md#open-conflicts-in-the-imported-hew-drafts). Body unedited from the source draft.
 
 **Author role:** Solution architect · **Version:** 0.1 draft · 21 Nov 2026
 Parent documents: `01-cto-technology-strategy.md`, `02-enterprise-architecture.md`. Shared assumptions and glossary: `00-README.md`.

@@ -1,6 +1,6 @@
 # SDD-06 · Validation and Pilot System
 
-> **Repository status:** Imported draft, source `03-solution-design-06-validation-pilot-system.md` (v0.1 draft, 21 Nov 2026). Not approved. It designs a pilot system, not an approved protocol; no study may start until the repo's safety, privacy and ethics gates in [docs/README.md](../README.md#governance) are signed. Its parents (`00-README.md`, `01-cto-technology-strategy.md`, `02-enterprise-architecture.md`) are not in this repository yet. See [the open conflicts](../README.md#open-conflicts-in-the-imported-hew-drafts). Body unedited from the source draft.
+> **Repository status:** Imported draft, source `03-solution-design-06-validation-pilot-system.md` (v0.1 draft, 21 Nov 2026). Not approved. It designs a pilot system, not an approved protocol; no study may start until the repo's safety, privacy and ethics gates in [docs/README.md](../README.md#governance) are signed. Its parents (`00-README.md`, `01-cto-technology-strategy.md`, `02-enterprise-architecture.md`) are unavailable in this repository and are not being imported with this set, and SDD-02 is absent as well, so citations to any of them are informational only and confer no approval. See [the open conflicts](../README.md#open-conflicts-in-the-imported-hew-drafts). Body unedited from the source draft.
 
 **Author role:** Solution architect · **Version:** 0.1 draft · 21 Nov 2026
 Parent documents: `01-cto-technology-strategy.md`, `02-enterprise-architecture.md`. Shared assumptions and glossary: `00-README.md`.

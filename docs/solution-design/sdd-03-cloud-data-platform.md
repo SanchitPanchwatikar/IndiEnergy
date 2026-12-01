@@ -1,6 +1,6 @@
 # SDD-03 · Cloud and Data Platform
 
-> **Repository status:** Imported draft, source `03-solution-design-03-cloud-data-platform.md` (v0.1 draft, 21 Nov 2026). Not approved. Its parent documents (`00-README.md`, `01-cto-technology-strategy.md`, `02-enterprise-architecture.md`) are not in this repository yet, and the AWS reference and region choices it assumes are not settled here — hosting remains TBD under [ADR-0012](../adr/0012-website-and-prototype-stack.md). See [the open conflicts](../README.md#open-conflicts-in-the-imported-hew-drafts). Body unedited from the source draft.
+> **Repository status:** Imported draft, source `03-solution-design-03-cloud-data-platform.md` (v0.1 draft, 21 Nov 2026). Not approved. Its parent documents (`00-README.md`, `01-cto-technology-strategy.md`, `02-enterprise-architecture.md`) are unavailable in this repository and are not being imported with this set, and SDD-02 is absent as well, so citations to any of them are informational only and confer no approval. The AWS reference and region choices it assumes are not settled here — hosting remains TBD under [ADR-0012](../adr/0012-website-and-prototype-stack.md). See [the open conflicts](../README.md#open-conflicts-in-the-imported-hew-drafts). Body unedited from the source draft.
 
 **Author role:** Solution architect · **Version:** 0.1 draft · 21 Nov 2026
 Parent documents: `01-cto-technology-strategy.md`, `02-enterprise-architecture.md`. Shared assumptions and glossary: `00-README.md`.

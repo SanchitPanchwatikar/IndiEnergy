@@ -1,6 +1,6 @@
 # AuraSync Implementation Tracker
 
-> **Document control:** Version 0.5 | Status: Active register — P0 decisions proposed, P1 site in progress, five unapproved external drafts recorded | Owner: Delivery lead (TBD) | Last reviewed: 2026-11-27
+> **Document control:** Version 0.6 | Status: Active register — P0 decisions proposed, P1 site in progress, five unapproved external drafts recorded | Owner: Delivery lead (TBD) | Last reviewed: 2026-12-01
 
 This is the authoritative status, ownership, evidence, blocker, and traceability register for [`QWEN_IMPLEMENTATION_TASKS.md`](../../QWEN_IMPLEMENTATION_TASKS.md). The checkboxes in the backlog are a convenience only; update this register when work starts or finishes.
 
@@ -69,16 +69,17 @@ On 2026-11-26 the five HEW solution-design drafts below were imported verbatim (
 
 Rules for these rows:
 
-- No draft may be cited as design trace for a task in the table above until the conflict it depends on is settled by an ADR.
+- A draft may be cited as design trace for a task only where no open conflict touches that content. OC-6 (missing parents) is closed: the cited parents and SDD-02 are unavailable and those citations are informational only. OC-1…OC-5 remain open, so content they cover still needs an ADR before it is cited.
 - Status stays **Deferred** until the founder records the decision and, where stated, qualified review.
 - Approved decisions are recorded in the [ADR log](../adr/README.md) with this repository's ADR-0001…ADR-0012 numbering, not the drafts' ADR-001…ADR-014 numbering.
+- **OC-6 is closed (2026-12-01).** Every draft cites `00-README.md`, `01-cto-technology-strategy.md`, `02-enterprise-architecture.md` and SDD-02. None of the four is in this repository and none is being imported with this set, so those citations — and every `SDD-02 §x.y` reference in the draft bodies — are informational only and confer no approval. Recorded per draft in the Parent citations column; closure needed no ADR because it settles no design question. With OC-6 closed, a draft may supply design trace for content that no open OC item touches; the drafts remain unapproved and nothing here schedules their content as work.
 - **The conflicts themselves are not described here.** [docs/README.md § Open conflicts](../README.md#open-conflicts-in-the-imported-hew-drafts) is their single source: it holds each conflict's ID (OC-1…OC-6), both sides of the disagreement, and the decision it needs. This table only maps each draft to the OC IDs that block it, so recording a decision means editing the source row and the ADR — never this table.
 
-| Imported document | Status | Owner | Blocked by | Decision record |
-|---|---|---|---|---|
-| [SDD-01 wrist unit](../solution-design/sdd-01-wrist-unit.md) — hardware and firmware, W-Lite vs W-Thermal | Deferred — unapproved external input | Founder | OC-1, OC-2, OC-6 | None — ADR pending |
-| [SDD-03 cloud and data platform](../solution-design/sdd-03-cloud-data-platform.md) — AWS reference, regional cells, ingestion, OTA, deletion | Deferred — unapproved external input | Founder | OC-3, OC-4, OC-6 | None — ADR pending |
-| [SDD-04 closed-loop engine](../solution-design/sdd-04-closed-loop-engine.md) — ARM state, interventions I-01…I-08, rule policy, decision log | Deferred — unapproved external input | Founder | OC-2, OC-6; its reason strings also need [claims-matrix](../product/claims-matrix.md) approval | None — ADR pending |
-| [SDD-05 security, privacy, safety and compliance](../solution-design/sdd-05-security-privacy-compliance.md) — STRIDE, consent matrix, DPIA, hazards H-01…H-11, proposed ADR-013/ADR-014 | Deferred — unapproved external input | Founder | OC-5, OC-6 | None — ADR pending |
-| [SDD-06 validation and pilot system](../solution-design/sdd-06-validation-pilot-system.md) — crossover vs parallel design, yoked sham, randomisation, adverse-event workflow, gate G2 rules | Deferred — unapproved external input | Founder | OC-2, OC-3, OC-6 | None — ADR pending |
+| Imported document | Status | Owner | Blocked by | Decision record | Parent citations |
+|---|---|---|---|---|---|
+| [SDD-01 wrist unit](../solution-design/sdd-01-wrist-unit.md) — hardware and firmware, W-Lite vs W-Thermal | Deferred — unapproved external input | Founder | OC-1, OC-2 | None — ADR pending | Parents and SDD-02 unavailable — informational only |
+| [SDD-03 cloud and data platform](../solution-design/sdd-03-cloud-data-platform.md) — AWS reference, regional cells, ingestion, OTA, deletion | Deferred — unapproved external input | Founder | OC-3, OC-4 | None — ADR pending | Parents and SDD-02 unavailable — informational only |
+| [SDD-04 closed-loop engine](../solution-design/sdd-04-closed-loop-engine.md) — ARM state, interventions I-01…I-08, rule policy, decision log | Deferred — unapproved external input | Founder | OC-2; its reason strings also need [claims-matrix](../product/claims-matrix.md) approval | None — ADR pending | Parents and SDD-02 unavailable — informational only |
+| [SDD-05 security, privacy, safety and compliance](../solution-design/sdd-05-security-privacy-compliance.md) — STRIDE, consent matrix, DPIA, hazards H-01…H-11, proposed ADR-013/ADR-014 | Deferred — unapproved external input | Founder | OC-5 | None — ADR pending | Parents and SDD-02 unavailable — informational only |
+| [SDD-06 validation and pilot system](../solution-design/sdd-06-validation-pilot-system.md) — crossover vs parallel design, yoked sham, randomisation, adverse-event workflow, gate G2 rules | Deferred — unapproved external input | Founder | OC-2, OC-3 | None — ADR pending | Parents and SDD-02 unavailable — informational only |
 
