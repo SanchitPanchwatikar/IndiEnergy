@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s · AuraSync",
   },
   description:
-    "AuraSync is an early wellness concept exploring whether a wrist-worn sensor, a phone app, and a short breathing practice can help someone notice how they feel. Not a medical device. No product for sale.",
+    "AuraSync is an early wellness concept that starts with the person: your energy, your attention, and your rest. A wrist-worn sensor and a phone app are intended as quiet instruments, not a dashboard. Not a medical device. No product for sale.",
 };
 
 export default function RootLayout({

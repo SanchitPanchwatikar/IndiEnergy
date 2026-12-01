@@ -115,7 +115,8 @@ const roadmap = [
 ];
 
 const nonClaims = [
-  "We do not claim to measure, transfer, or harmonise “energy”.",
+  "We do not claim to measure, transfer, or harmonise “energy”; the word is used here only in its everyday sense.",
+  "We do not turn “energy” into a score, a label, or a prediction about you.",
   "We do not diagnose, treat, cure, or prevent any condition.",
   "We do not detect anxiety, depression, or burnout.",
   "We do not infer your emotions from a sensor reading.",
@@ -140,7 +141,9 @@ export default function ConceptStatusPage() {
             What exists today.
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-7 text-muted">
-            AuraSync is an early wellness concept, not a product. This page is
+            AuraSync is an early wellness concept, not a product. It starts with
+            the person — what someone wants to notice about their own energy,
+            attention, and rest — and treats hardware as optional. This page is
             the honest inventory: what has been built, what is in progress, and
             what has not started. It will change as the work does.
           </p>

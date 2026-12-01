@@ -9,9 +9,10 @@ export function SiteFooter() {
           <div>
             <Wordmark tone="light" />
             <p className="mt-5 max-w-sm text-sm leading-6 text-cream/55">
-              AuraSync is a wellness concept in development. It is not a medical
-              device, it does not diagnose or treat anything, and no product is
-              for sale.
+              AuraSync is a wellness concept in development. It starts with the
+              person — your energy, your attention, your rest — and treats
+              hardware as optional. It is not a medical device, it does not
+              diagnose or treat anything, and no product is for sale.
             </p>
           </div>
 

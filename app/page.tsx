@@ -1,16 +1,31 @@
 import Link from "next/link";
 import { AuraRings } from "@/components/aura-rings";
 
+const meaning = [
+  {
+    title: "An everyday word",
+    body: "On this site, human energy means the ordinary thing: how rested, available, and like yourself you feel through a day. Not a force, a field, or a charge in the body — your own lived sense of having something to give.",
+  },
+  {
+    title: "Not a measurement",
+    body: "Nothing in this concept measures, transfers, or harmonises energy. The sensor is intended to read pulse, skin conductance, skin temperature, and movement — and even those are shown as estimates, with their limits attached.",
+  },
+  {
+    title: "You are the subject, not the output",
+    body: "No score about you, no label, no prediction. The concept exists to give you a little more room to notice your own state, and to leave every decision about it with you.",
+  },
+];
+
 const steps = [
   {
     number: "01",
     title: "Sense",
-    body: "A wrist-worn prototype is intended to read pulse, skin conductance, skin temperature, and movement. The app shows these as estimates with a quality flag — never as a diagnosis.",
+    body: "A wrist-worn prototype is intended to read pulse, skin conductance, skin temperature, and movement — a small set of things a wearable can actually observe. You see them as estimates with a quality flag, never as a diagnosis.",
   },
   {
     number: "02",
     title: "Notice",
-    body: "You see your own signals, plainly. No mood label, no stress score, and no notification telling you how you feel.",
+    body: "You see your own signals, plainly, and you decide what they mean to you. No mood label, no stress score, and no notification telling you how you feel.",
   },
   {
     number: "03",
@@ -30,7 +45,7 @@ const principles = [
   },
   {
     title: "Honest signals",
-    body: "A measurement the prototype cannot trust is shown as unavailable. We would rather show a gap than invent a number.",
+    body: "A measurement the prototype cannot trust is shown as unavailable. We would rather show a gap than invent a number about you.",
   },
 ];
 
@@ -39,6 +54,11 @@ const faqs = [
     question: "Can I buy an AuraSync device?",
     answer:
       "No. There is no product for sale, no deposit, and no delivery date. This site exists to explain a concept that is still in development.",
+  },
+  {
+    question: "You say “human energy”. Do you measure it?",
+    answer:
+      "No. The phrase is used in its everyday sense: how rested and available you feel. The concept does not measure, transfer, or harmonise energy, and the sensor is intended to read ordinary physiological signals only — pulse, skin conductance, skin temperature, and movement.",
   },
   {
     question: "Is this a medical device?",
@@ -72,13 +92,14 @@ export default function HomePage() {
             </p>
 
             <h1 className="mt-6 max-w-2xl text-balance font-display text-5xl leading-[1.03] tracking-[-0.02em] sm:text-6xl lg:text-7xl">
-              A quieter way to notice how you feel.
+              Start with the person, not the reading.
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-7 text-cream/70 sm:text-lg sm:leading-8">
-              AuraSync is a wellness concept: a wrist-worn sensor, a phone app,
-              and a simple breathing practice — built around your permission and
-              your control.
+              AuraSync is a wellness concept built around your energy, your
+              attention, and your rest — not around a dashboard. A wrist-worn
+              sensor and a phone app are meant to be quiet instruments in that,
+              and nothing more.
             </p>
 
             <div className="mt-9 flex flex-wrap gap-3">
@@ -111,7 +132,9 @@ export default function HomePage() {
             </span>
             <p>
               Not a medical device. It does not diagnose, treat, or measure
-              “energy”. It is not available to buy.
+              “energy”, and it does not transfer or harmonise it either — the
+              word is used here only in its everyday sense. It is not available
+              to buy.
             </p>
           </div>
         </div>
@@ -120,20 +143,51 @@ export default function HomePage() {
       <section className="border-b border-ink/10 bg-paper">
         <div className="mx-auto grid max-w-6xl gap-8 px-5 py-20 sm:px-8 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16">
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-clay-ink">
-            Why we are building
+            Why we start with the person
           </p>
           <div>
             <h2 className="max-w-3xl text-balance font-display text-3xl leading-snug tracking-[-0.01em] sm:text-4xl">
               Most “calm” apps ask for more attention. We are testing whether a
-              physical signal and a short breathing practice can ask for less.
+              quiet instrument and a short breathing practice can ask for less
+              of yours.
             </h2>
             <p className="mt-6 max-w-2xl text-sm leading-7 text-muted sm:text-base">
               That is a hypothesis, not a promise. The first version is
-              deliberately small: one wrist-worn development device, one phone
-              app, and a practice you control. We are not claiming it reduces
-              stress or improves health — only that it is worth testing
+              deliberately small: one person, one wrist-worn development device,
+              one phone app, and a practice you control. We are not claiming it
+              reduces stress or improves health — only that it is worth testing
               carefully, with people, before anyone spends money on hardware.
             </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-b border-ink/10 bg-paper">
+        <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-clay-ink">
+                Terms
+              </p>
+              <h2 className="mt-3 font-display text-3xl tracking-[-0.01em] sm:text-4xl">
+                What we mean by human energy.
+              </h2>
+            </div>
+            <p className="max-w-sm text-sm leading-6 text-muted">
+              Defined once, here, so nothing later on this site can quietly
+              stretch the word into something it is not.
+            </p>
+          </div>
+
+          <div className="mt-10 grid gap-x-12 gap-y-10 md:grid-cols-3">
+            {meaning.map((item) => (
+              <div key={item.title} className="border-t border-ink/15 pt-5">
+                <h3 className="font-display text-xl">{item.title}</h3>
+                <p className="mt-2.5 text-sm leading-6 text-muted">
+                  {item.body}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -177,6 +231,9 @@ export default function HomePage() {
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-clay-ink">
             Design principles
           </p>
+          <h2 className="mt-3 max-w-2xl font-display text-3xl tracking-[-0.01em] sm:text-4xl">
+            The person comes before the feature.
+          </h2>
           <div className="mt-8 grid gap-x-12 gap-y-10 md:grid-cols-3">
             {principles.map((principle) => (
               <div key={principle.title} className="border-t border-ink/15 pt-5">

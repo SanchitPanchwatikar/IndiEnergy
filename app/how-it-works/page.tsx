@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "How it works",
   description:
-    "How the AuraSync concept is intended to work: sense a small set of body signals, show them honestly, and offer a breathing practice the user controls.",
+    "How the AuraSync concept is intended to work, starting with the person: sense a small set of body signals, show them honestly, and offer a breathing practice the user controls.",
 };
 
 const signals = [
@@ -52,7 +52,10 @@ export default function HowItWorksPage() {
           <p className="mt-6 max-w-2xl text-base leading-7 text-muted">
             This page describes the intended interaction of a concept, not a
             finished product. No device has been selected, and no reading is
-            available through this website.
+            available through this website. The order below is deliberate: a
+            person first, a practice second, and hardware last. “Energy” is used
+            on this site in its everyday sense — how rested and available you
+            feel — and nothing here measures it.
           </p>
         </div>
       </section>
@@ -67,11 +70,12 @@ export default function HowItWorksPage() {
           </div>
           <div>
             <p className="max-w-2xl text-base leading-7 text-muted">
-              The concept starts with a small, deliberate set of signals from a
-              wrist-worn development device. The aim is not to explain you to
-              yourself. It is to give you a plain view of a few things a
-              wearable can actually observe, and to be clear about everything it
-              cannot.
+              The concept starts with a person, not a device: someone who wants
+              to notice their own state without being scored. From there it uses
+              a small, deliberate set of signals from a wrist-worn development
+              device. The aim is not to explain you to yourself. It is to give
+              you a plain view of a few things a wearable can actually observe,
+              and to be clear about everything it cannot.
             </p>
 
             <div className="mt-8 overflow-x-auto rounded-2xl border border-ink/10 bg-paper">
@@ -128,10 +132,12 @@ export default function HowItWorksPage() {
           </div>
           <div>
             <p className="max-w-2xl text-base leading-7 text-muted">
-              The app shows what it has, in three honest states: good, limited,
-              or unavailable. It does not convert a reading into a mood, a
-              stress score, or a prediction. Those would be interpretations the
-              concept cannot support.
+              Because the person is the subject, attention comes before
+              interpretation. The app shows what it has, in three honest states:
+              good, limited, or unavailable. It does not convert a reading into
+              a mood, a stress score, or a prediction. Those would be
+              interpretations the concept cannot support, and they would put the
+              device above you.
             </p>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
@@ -168,7 +174,8 @@ export default function HowItWorksPage() {
           <div>
             <p className="max-w-2xl text-base leading-7 text-muted">
               A guided breathing session is the one part of the concept that
-              does not need a device at all. It is intended to be simple,
+              does not need a device at all — and it is the part that depends
+              most on you rather than on a reading. It is intended to be simple,
               interruptible, and always under your control.
             </p>
 
