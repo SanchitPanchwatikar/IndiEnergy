@@ -1,6 +1,6 @@
 # AuraSync Implementation Tracker
 
-> **Document control:** Version 0.6 | Status: Active register — P0 decisions proposed, P1 site in progress, five unapproved external drafts recorded | Owner: Delivery lead (TBD) | Last reviewed: 2026-12-01
+> **Document control:** Version 0.8 | Status: Active register — P0 decisions proposed, P1 site in progress, five unapproved external drafts recorded | Owner: Delivery lead (TBD) | Last reviewed: 2026-12-01
 
 This is the authoritative status, ownership, evidence, blocker, and traceability register for [`QWEN_IMPLEMENTATION_TASKS.md`](../../QWEN_IMPLEMENTATION_TASKS.md). The checkboxes in the backlog are a convenience only; update this register when work starts or finishes.
 
@@ -18,8 +18,8 @@ This is the authoritative status, ownership, evidence, blocker, and traceability
 | Task | Status | Owner | Evidence / approval | Blocker / dependency | Design trace |
 |---|---|---|---|---|---|
 | [F0.1](../../QWEN_IMPLEMENTATION_TASKS.md) — Choose first customer/use case | In progress | Founder | [ADR-0008](../adr/0008-first-customer-and-job.md) (Proposed) | Founder sign-off and interview evidence pending | [CTO strategy](../strategy/cto-strategy.md) |
-| [F0.2](../../QWEN_IMPLEMENTATION_TASKS.md) — Approve V1 feature boundary | In progress | Founder | [ADR-0009](../adr/0009-v1-feature-boundary.md) (Proposed) | Founder sign-off pending | [CTO strategy](../strategy/cto-strategy.md), [enterprise architecture](../architecture/enterprise-architecture.md) |
-| [F0.3](../../QWEN_IMPLEMENTATION_TASKS.md) — Approve claims and terminology | In progress | Founder | [ADR-0010](../adr/0010-public-claims-ceiling.md) (Proposed); site copy written to concept-only ceiling | Qualified claims review pending | [claims matrix](../product/claims-matrix.md) |
+| [F0.2](../../QWEN_IMPLEMENTATION_TASKS.md) — Approve V1 feature boundary | In progress | Founder | [ADR-0009](../adr/0009-v1-feature-boundary.md) (Proposed) | Founder sign-off pending; closing it also settles **OC-2** (thermal channel) for the imported drafts — [conflicts table](../README.md#open-conflicts-in-the-imported-hew-drafts) | [CTO strategy](../strategy/cto-strategy.md), [enterprise architecture](../architecture/enterprise-architecture.md) |
+| [F0.3](../../QWEN_IMPLEMENTATION_TASKS.md) — Approve claims and terminology | In progress | Founder | [ADR-0010](../adr/0010-public-claims-ceiling.md) (Proposed); site copy written to concept-only ceiling | Qualified claims review pending; closing it also settles **OC-1** (product name and "energy" terminology) for the imported drafts — [conflicts table](../README.md#open-conflicts-in-the-imported-hew-drafts) | [claims matrix](../product/claims-matrix.md) |
 | [F0.4](../../QWEN_IMPLEMENTATION_TASKS.md) — Decide launch geography and commercial model | In progress | Founder | [ADR-0011](../adr/0011-launch-market-and-commercial-model.md) (Proposed) | Qualified legal review pending | [CTO strategy](../strategy/cto-strategy.md), [commerce gate](../solution-design/04-production-operations.md) |
 | [F1.1](../../QWEN_IMPLEMENTATION_TASKS.md) — Test problem and user need | Not started | Unassigned | — | F0.1 | [CTO strategy](../strategy/cto-strategy.md) |
 | [F1.2](../../QWEN_IMPLEMENTATION_TASKS.md) — Verify sensor/device feasibility | Not started | Unassigned | — | F0.2 | [device and data](../solution-design/03-device-and-data.md) |
@@ -29,7 +29,7 @@ This is the authoritative status, ownership, evidence, blocker, and traceability
 | [F1.6](../../QWEN_IMPLEMENTATION_TASKS.md) — Validate competitors and alternatives | Not started | Unassigned | — | F0.1 | [CTO strategy](../strategy/cto-strategy.md) |
 | [F1.7](../../QWEN_IMPLEMENTATION_TASKS.md) — Define retention schedule and owner | Not started | Unassigned | — | F0.4, F1.4 | [enterprise architecture](../architecture/enterprise-architecture.md), [waitlist design](../solution-design/01-prelaunch-experience.md) |
 | [F2.1](../../QWEN_IMPLEMENTATION_TASKS.md) — Inventory repository and mock-up | Not started | Unassigned | — | — | [prototype README](../prototypes/README.md) |
-| [F2.2](../../QWEN_IMPLEMENTATION_TASKS.md) — Propose minimum architecture | Not started | Unassigned | — | F0.2, F2.1 | [enterprise architecture](../architecture/enterprise-architecture.md), ADR-0002 |
+| [F2.2](../../QWEN_IMPLEMENTATION_TASKS.md) — Propose minimum architecture | Not started | Unassigned | — | F0.2, F2.1; closing it also settles **OC-3** (hosting and stack) for the imported drafts — [conflicts table](../README.md#open-conflicts-in-the-imported-hew-drafts) | [enterprise architecture](../architecture/enterprise-architecture.md), ADR-0002 |
 | [F2.3](../../QWEN_IMPLEMENTATION_TASKS.md) — Define privacy/security requirements | Not started | Unassigned | — | F1.4, F1.7 | [enterprise architecture](../architecture/enterprise-architecture.md), ADR-0003 |
 | [F2.4](../../QWEN_IMPLEMENTATION_TASKS.md) — Establish engineering checks | Not started | Unassigned | — | F2.1, F2.2 | [production operations](../solution-design/04-production-operations.md) |
 | [F2.5](../../QWEN_IMPLEMENTATION_TASKS.md) — Set accessibility requirements | Not started | Unassigned | — | F0.1, F2.1 | [pre-launch experience](../solution-design/01-prelaunch-experience.md), [companion app](../solution-design/02-companion-app.md) |
@@ -41,7 +41,7 @@ This is the authoritative status, ownership, evidence, blocker, and traceability
 | [F4.2](../../QWEN_IMPLEMENTATION_TASKS.md) — Add typed device adapter | Not started | Unassigned | — | F1.2, ADR-0004 | [device and data](../solution-design/03-device-and-data.md) |
 | [F4.3](../../QWEN_IMPLEMENTATION_TASKS.md) — Validate signal quality/metrics | Not started | Unassigned | — | F1.2, F4.2 | [device and data](../solution-design/03-device-and-data.md), [claims matrix](../product/claims-matrix.md) |
 | [F4.4](../../QWEN_IMPLEMENTATION_TASKS.md) — Add consent-based check-ins/history | Not started | Unassigned | — | F1.7, F2.3, F4.1 | [companion app](../solution-design/02-companion-app.md) |
-| [F4.5](../../QWEN_IMPLEMENTATION_TASKS.md) — Decide on accounts/cloud sync | Not started | Unassigned | — | F2.3, F4.2–F4.4 | ADR-0005, [enterprise architecture](../architecture/enterprise-architecture.md) |
+| [F4.5](../../QWEN_IMPLEMENTATION_TASKS.md) — Decide on accounts/cloud sync | Not started | Unassigned | — | F2.3, F4.2–F4.4; closing it also settles **OC-4** (accounts, cloud sync and data lake) for the imported drafts — [conflicts table](../README.md#open-conflicts-in-the-imported-hew-drafts) | ADR-0005, [enterprise architecture](../architecture/enterprise-architecture.md) |
 | [F5.1](../../QWEN_IMPLEMENTATION_TASKS.md) — Implement user-controlled guidance | Not started | Unassigned | — | F4.1 | [companion app](../solution-design/02-companion-app.md) |
 | [F5.2](../../QWEN_IMPLEMENTATION_TASKS.md) — Add approved optional haptics | Not started | Unassigned | — | F1.3, F1.2, F4.2 | [device and data](../solution-design/03-device-and-data.md) |
 | [F5.3](../../QWEN_IMPLEMENTATION_TASKS.md) — Add explainable response rules | Not started | Unassigned | — | F0.3, F4.3, F5.1 | [companion app](../solution-design/02-companion-app.md), [claims matrix](../product/claims-matrix.md) |
@@ -69,6 +69,7 @@ On 2026-11-26 the five HEW solution-design drafts below were imported verbatim (
 
 Rules for these rows:
 
+- A decision that settles a draft conflict names that OC ID in its **Blocker / dependency** cell, so closing the decision shows the imported content it also governs. The conflict itself is described only in [docs/README.md § Open conflicts](../README.md#open-conflicts-in-the-imported-hew-drafts).
 - A draft may be cited as design trace for a task only where no open conflict touches that content. OC-6 (missing parents) is closed: the cited parents and SDD-02 are unavailable and those citations are informational only. OC-1…OC-5 remain open, so content they cover still needs an ADR before it is cited.
 - Status stays **Deferred** until the founder records the decision and, where stated, qualified review.
 - Approved decisions are recorded in the [ADR log](../adr/README.md) with this repository's ADR-0001…ADR-0012 numbering, not the drafts' ADR-001…ADR-014 numbering.
