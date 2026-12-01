@@ -1,4 +1,4 @@
-# AuraSync architecture and delivery documents
+# Rhythma architecture and delivery documents
 
 > **Document control:** Version 0.5 | Status: Index | Owner: Delivery lead (TBD) | Last reviewed: 2026-12-01
 
@@ -43,7 +43,7 @@ The five SDD drafts imported under `solution-design/` are an external HEW design
 
 | ID | Conflict | Status | Imported drafts say | This repository records | Decision needed |
 |---|---|---|---|---|---|
-| OC-1 | Product name | Open | HEW, "Human Energy Wearable" | AuraSync throughout the site and documents; "energy" transfer claims are prohibited (C-005 in the [claims matrix](product/claims-matrix.md)) | Naming and terminology approval (F0.3), any rename recorded as an ADR |
+| OC-1 | Product name | Open | HEW, "Human Energy Wearable" | Rhythma, chosen 2026-12-01 at the founder's direction and recorded with its clearance reasons in [ADR-0013](adr/0013-product-name.md); "energy" transfer claims are prohibited (C-005 in the [claims matrix](product/claims-matrix.md)) | Terminology approval (F0.3) is still open; the name itself is decided |
 | OC-2 | Thermal channel | Open | Warm/cool actuation is designed in full (D-2, W-Thermal, I-03/I-04, hazards H-01/H-02) | [ADR-0009](adr/0009-v1-feature-boundary.md) excludes heaters, thermal actuators and light therapy from V1 | Whether thermal hardware is in or out of V1 (D-2, F0.2), with qualified hardware safety review of any change |
 | OC-3 | Hosting and stack | Open | AWS reference with ECS Fargate, Aurora, S3, Kinesis, Cognito, Terraform and `ap-south-1` | Hosting is TBD under [ADR-0012](adr/0012-website-and-prototype-stack.md); nothing here commits a cloud provider | Provider, region and stack decision (ADR-0012, F2.2), taken independently of this draft |
 | OC-4 | Data posture | Open | Accounts, cloud sync, a data lake and research raw capture are baseline | V1 is local-first with an optional, approved backend only for a demonstrated need | Accounts and cloud-sync decision (ADR-0005, F4.5) plus privacy review of any data-lake or raw-capture use |

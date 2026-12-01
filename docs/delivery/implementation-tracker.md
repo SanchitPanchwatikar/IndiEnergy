@@ -1,4 +1,4 @@
-# AuraSync Implementation Tracker
+# Rhythma Implementation Tracker
 
 > **Document control:** Version 0.9 | Status: Active register — P0 decisions proposed, P1 site in progress, five unapproved external drafts recorded | Owner: Delivery lead (TBD) | Last reviewed: 2026-12-01
 
@@ -25,7 +25,7 @@ The backlog allows out-of-sequence work only when the founder records the except
 |---|---|---|---|---|---|
 | [F0.1](../../QWEN_IMPLEMENTATION_TASKS.md) — Choose first customer/use case | In progress | Founder | [ADR-0008](../adr/0008-first-customer-and-job.md) (Proposed) | Founder sign-off and interview evidence pending | [CTO strategy](../strategy/cto-strategy.md) |
 | [F0.2](../../QWEN_IMPLEMENTATION_TASKS.md) — Approve V1 feature boundary | In progress | Founder | [ADR-0009](../adr/0009-v1-feature-boundary.md) (Proposed) | Founder sign-off pending; closing it also settles **OC-2** (thermal channel) for the imported drafts — [conflicts table](../README.md#open-conflicts-in-the-imported-hew-drafts) | [CTO strategy](../strategy/cto-strategy.md), [enterprise architecture](../architecture/enterprise-architecture.md) |
-| [F0.3](../../QWEN_IMPLEMENTATION_TASKS.md) — Approve claims and terminology | In progress | Founder | [ADR-0010](../adr/0010-public-claims-ceiling.md) (Proposed); site copy written to concept-only ceiling | Qualified claims review pending; closing it also settles **OC-1** (product name and "energy" terminology) for the imported drafts — [conflicts table](../README.md#open-conflicts-in-the-imported-hew-drafts) | [claims matrix](../product/claims-matrix.md) |
+| [F0.3](../../QWEN_IMPLEMENTATION_TASKS.md) — Approve claims and terminology | In progress | Founder | [ADR-0010](../adr/0010-public-claims-ceiling.md) (Proposed); site copy written to concept-only ceiling; the product name is settled as Rhythma under [ADR-0013](../adr/0013-product-name.md) (Accepted 2026-12-01) | Qualified claims review pending; the name half of **OC-1** is decided, but its terminology half stays open — [conflicts table](../README.md#open-conflicts-in-the-imported-hew-drafts) | [claims matrix](../product/claims-matrix.md) |
 | [F0.4](../../QWEN_IMPLEMENTATION_TASKS.md) — Decide launch geography and commercial model | In progress | Founder | [ADR-0011](../adr/0011-launch-market-and-commercial-model.md) (Proposed) | Qualified legal review pending | [CTO strategy](../strategy/cto-strategy.md), [commerce gate](../solution-design/04-production-operations.md) |
 | [F1.1](../../QWEN_IMPLEMENTATION_TASKS.md) — Test problem and user need | Not started | Unassigned | — | F0.1 | [CTO strategy](../strategy/cto-strategy.md) |
 | [F1.2](../../QWEN_IMPLEMENTATION_TASKS.md) — Verify sensor/device feasibility | Not started | Unassigned | — | F0.2 | [device and data](../solution-design/03-device-and-data.md) |

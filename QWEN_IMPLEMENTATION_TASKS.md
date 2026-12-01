@@ -1,4 +1,4 @@
-# AuraSync: Qwen implementation backlog
+# Rhythma: Qwen implementation backlog
 
 > **Document control:** Version 0.2 | Status: Working backlog — product and architecture decisions pending | Owner: Founder / delivery lead (TBD) | Last reviewed: 2026-11-20
 

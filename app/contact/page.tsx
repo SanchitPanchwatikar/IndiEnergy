@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "How to reach the AuraSync concept project. No support inbox is open yet, this site collects nothing, and nothing here is medical advice.",
+    "How to reach the Rhythma concept project. No support inbox is open yet, this site collects nothing, and nothing here is medical advice.",
 };
 
 export default function ContactPage() {

@@ -1,4 +1,4 @@
-# Enterprise Architecture — AuraSync
+# Enterprise Architecture — Rhythma
 
 > **Document control:** Version 0.2 | Status: Proposed target architecture; awaiting founder/technical approval | Owner: Enterprise / technical architect (TBD) | Last reviewed: 2026-11-20
 

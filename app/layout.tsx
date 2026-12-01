@@ -6,11 +6,11 @@ import { SiteFooter } from "@/components/site-footer";
 
 export const metadata: Metadata = {
   title: {
-    default: "AuraSync — a wellness concept in development",
-    template: "%s · AuraSync",
+    default: "Rhythma — a wellness concept in development",
+    template: "%s · Rhythma",
   },
   description:
-    "AuraSync is an early wellness concept that starts with the person: your energy, your attention, and your rest. A wrist-worn sensor and a phone app are intended as quiet instruments, not a dashboard. Not a medical device. No product for sale.",
+    "Rhythma is an early wellness concept that starts with the person: your energy, your attention, and your rest. A wrist-worn sensor and a phone app are intended as quiet instruments, not a dashboard. Not a medical device. No product for sale.",
 };
 
 export default function RootLayout({

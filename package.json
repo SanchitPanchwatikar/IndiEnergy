@@ -1,8 +1,8 @@
 {
-  "name": "aurasync-site",
+  "name": "rhythma-site",
   "version": "0.1.0",
   "private": true,
-  "description": "AuraSync pre-launch concept website. Static-first, claims-reviewed, no data collection.",
+  "description": "Rhythma pre-launch concept website. Static-first, claims-reviewed, no data collection.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -16,6 +16,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@opennextjs/cloudflare": "1.20.12",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^24.10.0",
     "@types/react": "^19.3.0",
@@ -23,7 +24,8 @@
     "eslint": "^9.39.0",
     "eslint-config-next": "16.4.6",
     "tailwindcss": "^4.3.5",
-    "typescript": "^5.9.0"
+    "typescript": "^5.9.0",
+    "wrangler": "4.148.0"
   },
   "engines": {
     "node": ">=20.9.0"

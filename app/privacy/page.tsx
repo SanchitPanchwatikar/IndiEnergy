@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Privacy",
   description:
-    "How the AuraSync concept website handles information: it collects none today, and any future list will require a reviewed notice and deletion path.",
+    "How the Rhythma concept website handles information: it collects none today, and any future list will require a reviewed notice and deletion path.",
 };
 
 export default function PrivacyPage() {

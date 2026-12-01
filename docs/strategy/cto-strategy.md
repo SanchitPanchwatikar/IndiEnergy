@@ -1,4 +1,4 @@
-# CTO Strategy — AuraSync
+# CTO Strategy — Rhythma
 
 > **Document control:** Version 0.2 | Status: Proposed for founder review | Owner: CTO (TBD) | Last reviewed: 2026-11-20
 

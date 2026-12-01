@@ -1,6 +1,6 @@
 # Website Copy Register — Claims Matrix Mapping
 
-> **Document control:** Version 0.4 | Status: Draft audit — no claim approved | Owner: Founder / product copy owner | Last reviewed: 2026-12-01 (re-audit after the human-first reframe)
+> **Document control:** Version 0.5 | Status: Draft audit — no claim approved | Owner: Founder / product copy owner | Last reviewed: 2026-12-01 (re-audit after the product rename to Rhythma)
 
 This register maps the public copy on the P1 website to the [claims matrix](claims-matrix.md), as required by [ADR-0010](../adr/0010-public-claims-ceiling.md) ("every public claim must map to a claims-matrix row"). It is an audit record, not an approval. No claim in the matrix has an evidence link, an approver, or a market recorded, so **no benefit, outcome, diagnostic, or measurement claim is approved for publication**.
 
@@ -11,6 +11,7 @@ This register maps the public copy on the P1 website to the [claims matrix](clai
 - **Ceiling applied:** ADR-0010 Option A — concept-only factual description, explicit non-claims, C-002-type feature description, and C-001-type measurement description with a quality caveat. Benefit language (C-003) is excluded entirely.
 - **Re-audit, 2026-12-01 (F3.3):** the `/contact` route was added, the footer gained a Contact link, and the privacy notice's Contact paragraph was corrected to link to it instead of stating no route exists. The new page was scanned and mapped below; it asserts no claim, and no matrix row changed state.
 - **Re-audit, 2026-12-01 (human-first reframe):** the site was re-centred on the person rather than the device, at the founder's direction. `/` gained a "What we mean by human energy" definition section and a matching FAQ; the hero, steps and principles were rewritten person-first; `/how-it-works` and `/concept-status` gained a one-line terminology definition; the metadata description and footer were reworded. **No matrix row changed state.** `C-005` remains **Prohibited**, and the everyday-sense definition is written so that the affirmative use of "energy" cannot be read as the transfer or measurement claim.
+- **Re-audit, 2026-12-01 (product rename):** the site name changed from AuraSync to Rhythma at the founder's direction, after a clearance check found the old name occupied (`AURASYNC`, US Reg. 99566670, Class 14; ASUS Aura Sync, Class 9). Only the brand string changed — the wordmark, metadata, footer, page copy and the two FAQ answers below. **No other copy was reworded and no matrix row changed state**; the C-005 position is unchanged, and the new name carries the sync-as-rhythm sense without asserting transfer.
 - **Method:** each block of claims-bearing copy was read on the page and mapped to a matrix row, to "non-claim", or to "no claim" (governance/status/navigation text). Copy was also scanned for the terms `energy, detect, diagnose, treat, cure, prevent, stress, anxiety, depression, burnout, calm, proven, clinical, reduce, improve, relieve, benefit, guarantee, track, monitor, measure`. Every hit was then classified as an assertion, a negation, or a stated limitation.
 
 ## Result
@@ -48,9 +49,9 @@ Status column uses the matrix's own states. "Within ceiling" means the copy stay
 | Step 03 Breathe: "a guided breathing session gives your attention somewhere simple to rest. You start it, and you can stop it at any time." | C-002 | Proposed | User control, no guaranteed effect. |
 | Principles H2 "The person comes before the feature." + "Your permission", "Local-first", "Honest signals" | No claim — design intent | — | Privacy and honesty intent; no capability assertion. |
 | "Where we are" list (Concept defined / This website / app / device / trial) | No claim — project status | — | Status labels only; the trial row says "usability only". |
-| FAQ 1: "Can I buy an AuraSync device?" → "No. There is no product for sale…" | Non-claim | — | |
+| FAQ 1: "Can I buy an Rhythma device?" → "No. There is no product for sale…" | Non-claim | — | |
 | FAQ 2: "You say 'human energy'. Do you measure it?" → "No. The phrase is used in its everyday sense…" | C-005 | Prohibited (as negation) | New. Answers the exact question the reframe invites, and the answer is a denial that also re-lists what the sensor does read. |
-| FAQ 3: "Is this a medical device?" → "No. AuraSync is not intended to diagnose, treat, cure, or prevent any condition." | Non-claim; C-006 | Prohibited (as negation) | |
+| FAQ 3: "Is this a medical device?" → "No. Rhythma is not intended to diagnose, treat, cure, or prevent any condition." | Non-claim; C-006 | Prohibited (as negation) | |
 | FAQ 4: "…may display pulse and HRV estimates… They do not establish whether you are stressed, calm, anxious, or unwell." | C-001 | Evidence needed | Both halves of the ADR-0010 requirement: qualified measurement wording plus denial of the emotional-state inference. |
 | FAQ 5: "What does this website collect about me?" → "Nothing." | Non-claim | — | Matches the site as built (no forms, cookies, or analytics). |
 | CTA "The build log is public." | No claim | — | **Open item 1.** Factually unverified — see Open items. |

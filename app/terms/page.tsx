@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Terms",
   description:
-    "Terms for the AuraSync concept website: informational only, not medical advice, and not an offer for sale.",
+    "Terms for the Rhythma concept website: informational only, not medical advice, and not an offer for sale.",
 };
 
 export default function TermsPage() {
@@ -34,7 +34,7 @@ export default function TermsPage() {
         <div>
           <h2 className="font-display text-2xl text-ink">Not medical advice</h2>
           <p className="mt-2">
-            AuraSync is a wellness concept, not a medical device or a healthcare
+            Rhythma is a wellness concept, not a medical device or a healthcare
             service. Nothing here diagnoses, treats, cures, or prevents any
             condition, and nothing here should replace advice from a qualified
             professional. If you have a health concern, seek appropriate care.

@@ -51,7 +51,7 @@ const principles = [
 
 const faqs = [
   {
-    question: "Can I buy an AuraSync device?",
+    question: "Can I buy an Rhythma device?",
     answer:
       "No. There is no product for sale, no deposit, and no delivery date. This site exists to explain a concept that is still in development.",
   },
@@ -63,7 +63,7 @@ const faqs = [
   {
     question: "Is this a medical device?",
     answer:
-      "No. AuraSync is not intended to diagnose, treat, cure, or prevent any condition. If you have a health concern, speak to a qualified professional.",
+      "No. Rhythma is not intended to diagnose, treat, cure, or prevent any condition. If you have a health concern, speak to a qualified professional.",
   },
   {
     question: "Does it tell me whether I am stressed?",
@@ -96,7 +96,7 @@ export default function HomePage() {
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-7 text-cream/70 sm:text-lg sm:leading-8">
-              AuraSync is a wellness concept built around your energy, your
+              Rhythma is a wellness concept built around your energy, your
               attention, and your rest — not around a dashboard. A wrist-worn
               sensor and a phone app are meant to be quiet instruments in that,
               and nothing more.

@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Concept status",
   description:
-    "An honest status page for AuraSync: what exists today, what is planned, what is not started, and the claims we will not make.",
+    "An honest status page for Rhythma: what exists today, what is planned, what is not started, and the claims we will not make.",
 };
 
 type StatusTone = "live" | "progress" | "planned" | "none";
@@ -141,7 +141,7 @@ export default function ConceptStatusPage() {
             What exists today.
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-7 text-muted">
-            AuraSync is an early wellness concept, not a product. It starts with
+            Rhythma is an early wellness concept, not a product. It starts with
             the person — what someone wants to notice about their own energy,
             attention, and rest — and treats hardware as optional. This page is
             the honest inventory: what has been built, what is in progress, and
@@ -155,7 +155,7 @@ export default function ConceptStatusPage() {
           <div className="overflow-x-auto rounded-2xl border border-ink/10">
             <table className="w-full min-w-[720px] border-collapse text-left text-sm">
               <caption className="sr-only">
-                Current status of each AuraSync surface
+                Current status of each Rhythma surface
               </caption>
               <thead className="bg-sand/60 text-[0.68rem] uppercase tracking-[0.16em] text-muted">
                 <tr>

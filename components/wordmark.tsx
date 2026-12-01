@@ -10,7 +10,7 @@ export function Wordmark({ tone = "dark" }: WordmarkProps) {
   return (
     <Link
       href="/"
-      aria-label="AuraSync home"
+      aria-label="Rhythma home"
       className="inline-flex items-center gap-2.5"
     >
       <span
@@ -43,7 +43,7 @@ export function Wordmark({ tone = "dark" }: WordmarkProps) {
           isLight ? "text-cream" : "text-ink",
         ].join(" ")}
       >
-        AURASYNC
+        RHYTHMA
       </span>
     </Link>
   );

@@ -1,6 +1,6 @@
 # Architecture Decision Records
 
-> **Document control:** Version 0.2 | Status: Working log — P0 decisions proposed | Owner: CTO / technical lead (TBD) | Last reviewed: 2026-11-21
+> **Document control:** Version 0.3 | Status: Working log — one decision accepted (ADR-0013), the rest proposed or not started | Owner: CTO / technical lead (TBD) | Last reviewed: 2026-12-01
 
 An ADR records one consequential decision and its trade-offs. These entries are **planned questions**, not accepted decisions. Do not treat this log or another proposal as implementation authorization.
 
@@ -30,8 +30,11 @@ Every ADR must identify an owner, approver(s), linked backlog task(s), evidence,
 | [ADR-0010](0010-public-claims-ceiling.md) | What public wording is permitted before claims are approved? | F0.3, F3.1, F5.3, F7.7 | Proposed | Founder / qualified claims reviewer | Awaiting review; no claim approved |
 | [ADR-0011](0011-launch-market-and-commercial-model.md) | Which market and commercial model apply to V1? | F0.4, F1.4, F1.7, F7.3 | Proposed | Founder / qualified legal reviewer | India and non-paid waitlist treated as assumptions |
 | [ADR-0012](0012-website-and-prototype-stack.md) | Which technology baseline applies to the website and prototype? | F2.1, F2.2, F2.4, F3.1–F3.4 | Proposed | Founder / CTO | Scaffold builds; hosting remains ADR-0006 |
+| [ADR-0013](0013-product-name.md) | Is the product and site name clear to use? | F0.3, F3.1–F3.3 | Accepted | Founder | Clearance check 2026-12-01: AuraSync conflicted (US Reg. 99566670, Class 14; ASUS Aura Sync, Class 9), so Rhythma was chosen; IP India and EUIPO searches still outstanding |
 
 On 2026-11-21 the planned umbrella question in ADR-0001 was split into ADR-0008–ADR-0011 so each P0 decision has its own reviewable record. ADR-0002–ADR-0007 keep their original IDs and questions. New IDs are appended; no ID is reused.
+
+ADR-0013 (2026-12-01) is the first entry marked **Accepted**: it records a decision the founder took directly, not a reviewed proposal. Every other row stays Proposed or Not started until named approvers and evidence are recorded.
 
 ## Creating and reviewing an ADR
 

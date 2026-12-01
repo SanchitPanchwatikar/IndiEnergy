@@ -9,7 +9,7 @@ export function SiteFooter() {
           <div>
             <Wordmark tone="light" />
             <p className="mt-5 max-w-sm text-sm leading-6 text-cream/55">
-              AuraSync is a wellness concept in development. It starts with the
+              Rhythma is a wellness concept in development. It starts with the
               person — your energy, your attention, your rest — and treats
               hardware as optional. It is not a medical device, it does not
               diagnose or treat anything, and no product is for sale.
@@ -77,7 +77,7 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-12 flex flex-col gap-2 border-t border-cream/10 pt-6 text-xs text-cream/65 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 AuraSync. Concept website — not an offer for sale.</p>
+          <p>© 2026 Rhythma. Concept website — not an offer for sale.</p>
           <p>An early concept, built in the open.</p>
         </div>
       </div>

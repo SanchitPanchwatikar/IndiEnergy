@@ -1,4 +1,4 @@
-# AuraSync Claims Matrix
+# Rhythma Claims Matrix
 
 > **Document control:** Version 0.1 | Status: Draft — no product claims approved | Owner: Founder / product owner (TBD) | Last reviewed: 2026-11-20
 

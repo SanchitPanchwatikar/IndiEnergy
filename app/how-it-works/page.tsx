@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "How it works",
   description:
-    "How the AuraSync concept is intended to work, starting with the person: sense a small set of body signals, show them honestly, and offer a breathing practice the user controls.",
+    "How the Rhythma concept is intended to work, starting with the person: sense a small set of body signals, show them honestly, and offer a breathing practice the user controls.",
 };
 
 const signals = [
@@ -193,7 +193,7 @@ export default function HowItWorksPage() {
             <div className="mt-8 rounded-2xl border border-ink/10 bg-cream/60 p-6">
               <h3 className="text-sm font-semibold">A note on safety</h3>
               <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">
-                AuraSync is a wellness concept, not a crisis service or a
+                Rhythma is a wellness concept, not a crisis service or a
                 medical device. It is not intended to diagnose, treat, or
                 manage any condition. If you are struggling with your mental
                 health, please contact a qualified professional or a local
